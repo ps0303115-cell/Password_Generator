@@ -1,0 +1,12 @@
+Problem Statement:
+Develop a Python command-line application that generates multiple secure random passwords based on user input. The system must ensure that each password:
+   -Contains random lowercase alphabetic characters (a–z)
+   -Includes random numeric digits (0–9) inserted at unpredictable positions
+   -Includes random uppercase letters to increase strength and complexity
+   -Enforces a minimum password length of 3 characters
+   -Allows the user to specify:
+      -The number of passwords to generate
+      -The length of each password individually
+   -Uses only built-in Python modules such as Python Software Foundation’s official runtime features including pseudorandom number generation through the random module
+   -Outputs the generated passwords clearly labeled on the terminal
+   -Is structured into modular functions for password creation and character transformation

@@ -1,0 +1,8 @@
+This project is a console-based password generation tool developed using the Python runtime.The application helps users create strong and unpredictable passwords automatically, reducing the risk of using weak or repeated passwords.
+   The program allows users to generate multiple passwords at once, where each password:
+       -Is built using random lowercase alphabetic characters
+       -Has numeric digits inserted at random positions
+       -Has selected characters converted to uppercase randomly
+       -Follows a minimum password length of 3 characters
+       -Is created through a modular function-based design
+   The project uses the built-in module random from Python’s standard library to generate secure pseudorandom values.The script is lightweight and does not require any third-party libraries, making it easy to run in offline environments.
